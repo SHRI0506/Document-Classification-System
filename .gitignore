@@ -1,0 +1,7 @@
+.venv/
+bert_results/
+dataset/
+models/
+uploads/
+__pycache__/
+*.pyc
